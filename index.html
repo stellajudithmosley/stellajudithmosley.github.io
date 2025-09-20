@@ -113,24 +113,23 @@ Margo's first and second books are <strong>out now</strong>!
 <br>
 <img class="subImage" src="https://i.etsystatic.com/24810500/r/il/03fe23/5425812242/il_fullxfull.5425812242_mgjj.jpg" alt="Margo book two">
 <br>
-<button>
 <a href="https://www.etsy.com/uk/shop/MargoTheDinosaur"
 target="_blank">
-Visit Margo's Store
-</a>
+<button>Visit Margo's Store
 </button>
-<br>
-<button>
-<a href="https://www.instagram.com/margo_the_dinosaur/?igshid=skmyxbz4qjqc"
-target="_blank">
-Visit 
-<br>@margo_the_dinosaur
-<br>on instagram
 </a>
 <br>
-<br>
-<img class="footImage" src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/170/286/original/Screenshot_2025-07-12_at_15.19.21.png?1752329974" alt="instapng">
+<a href="https://www.instagram.com/margo_the_dinosaur/?igshid=skmyxbz4qjqc" target="_blank">
+    <button>Visit
+    <br>@margo_the_dinosaur
+    <br>on instagram
+    <br>
+        <br>
+         <img class="footImage"
+    src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/170/286/original/Screenshot_2025-07-12_at_15.19.21.png?1752329974"
+    alt="instapng">
 </button>
+</a>
 </p>
 <br>
 <hr>
@@ -142,12 +141,15 @@ coded by Stella Mozza
 <script>
     function interactWithMargo() {
         let name = prompt("What is your name?");
-        let title = document.querySelector("h1");
-            title.innerHTML = "<span>Hello</span> " + name + ", lovely to meet you 🧡 ";
+        let title = document.querySelector("h1");            
+if (name >= null){        
+        title.innerHTML = "<span>Hello</span> Friend, lovely to meet you 🧡 ";
         }
+else {
+    title.innerHTML = "<span>Hello</span> " + name + ", lovely to meet you 🧡 ";
+}}
     let margoButton = document.querySelector("button");
-    margoButton.addEventListener("click", interactWithMargo)
-
+    margoButton.addEventListener("click", interactWithMargo)    
 </script>
 </body>
 </html>
